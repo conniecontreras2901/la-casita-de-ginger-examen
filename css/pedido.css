@@ -808,3 +808,12 @@
 .page-pedido .pedido-resumen .pedido-total {
     border-left: 5px solid #e8b866;
 }
+
+/* Ajuste examen (revisión Ev. 3): en computador el botón flotante tapaba el título
+   «¿Prefieres escribirnos directamente?». En esta página ese bloque ya tiene su propio
+   botón de WhatsApp, así que el flotante se oculta en pantallas grandes. */
+@media (min-width: 901px) {
+    .wa-float {
+        display: none;
+    }
+}
